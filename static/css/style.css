@@ -1,0 +1,498 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f7fc;
+    font-family: Arial, sans-serif;
+    color: #252b42;
+}
+
+
+/* Navbar */
+
+.custom-navbar {
+    background-color: #222b55;
+    padding: 17px 0;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    color: #dce1f4 !important;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffffff !important;
+}
+
+.add-expense-btn {
+    background-color: #6375e5;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.add-expense-btn:hover {
+    background-color: #5063d4;
+    color: white;
+}
+
+
+/* Dashboard Container */
+
+.dashboard-container {
+    padding-top: 40px;
+    padding-bottom: 50px;
+}
+
+
+/* Welcome Section */
+
+.welcome-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 32px;
+}
+
+.welcome-section h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.welcome-section p {
+    color: #858da4;
+    margin: 0;
+    font-size: 14px;
+}
+
+.date-display {
+    background: white;
+    padding: 11px 17px;
+    border-radius: 8px;
+    color: #5b6ee1;
+    font-size: 14px;
+    box-shadow: 0 3px 15px rgba(30, 45, 90, 0.04);
+}
+
+
+/* Summary Cards */
+
+.summary-section {
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    box-shadow: 0 4px 20px rgba(30, 45, 90, 0.04);
+    height: 100%;
+    transition: transform 0.2s;
+}
+
+.summary-card:hover {
+    transform: translateY(-4px);
+}
+
+.card-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.total-card .card-icon {
+    background: #e9edff;
+    color: #5b6ee1;
+}
+
+.count-card .card-icon {
+    background: #e2f8f1;
+    color: #20b99a;
+}
+
+.category-card .card-icon {
+    background: #fff2df;
+    color: #f5a623;
+}
+
+.summary-card p {
+    color: #858da4;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.summary-card h3 {
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.summary-card span {
+    font-size: 12px;
+    color: #a0a6b6;
+}
+
+
+/* Content Cards */
+
+.content-section {
+    margin-bottom: 30px;
+}
+
+.content-card {
+    background: white;
+    border-radius: 13px;
+    padding: 25px;
+    height: 100%;
+    box-shadow: 0 4px 20px rgba(30, 45, 90, 0.04);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: #9299ac;
+    margin: 0;
+}
+
+.heading-icon {
+    font-size: 23px;
+    color: #6375e5;
+}
+
+
+/* Chart */
+
+.chart-container {
+    height: 280px;
+    position: relative;
+}
+
+
+/* Monthly Overview */
+
+.overview-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.overview-item span {
+    color: #737c93;
+}
+
+.overview-item strong {
+    color: #303852;
+}
+
+.progress {
+    height: 8px;
+    background-color: #edf0f7;
+    border-radius: 20px;
+}
+
+.progress-bar {
+    border-radius: 20px;
+}
+
+.food-progress {
+    background-color: #5b6ee1;
+}
+
+.travel-progress {
+    background-color: #20b99a;
+}
+
+.shopping-progress {
+    background-color: #f5a623;
+}
+
+.others-progress {
+    background-color: #a78bfa;
+}
+
+
+/* Transactions */
+
+.transactions-section {
+    margin-bottom: 30px;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    color: #9299ac;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 15px 12px;
+    border-bottom: 1px solid #edf0f7;
+}
+
+.table tbody td {
+    padding: 16px 12px;
+    font-size: 13px;
+    color: #727b92;
+    border-bottom: 1px solid #f0f2f7;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.expense-name {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #303852;
+    font-weight: 600;
+}
+
+.transaction-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.food-icon {
+    background: #e9edff;
+    color: #5b6ee1;
+}
+
+.travel-icon {
+    background: #e2f8f1;
+    color: #20b99a;
+}
+
+.shopping-icon {
+    background: #fff2df;
+    color: #f5a623;
+}
+
+.other-icon {
+    background: #f0eaff;
+    color: #a78bfa;
+}
+
+.category-badge {
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.food-badge {
+    background: #e9edff;
+    color: #5b6ee1;
+}
+
+.travel-badge {
+    background: #e2f8f1;
+    color: #159b80;
+}
+
+.shopping-badge {
+    background: #fff2df;
+    color: #c98513;
+}
+
+.others-badge {
+    background: #f0eaff;
+    color: #8865d8;
+}
+
+.amount {
+    color: #303852 !important;
+    font-weight: 700;
+}
+
+.view-all-link {
+    text-decoration: none;
+    color: #6375e5;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.view-all-link:hover {
+    color: #4055ce;
+}
+
+
+/* Add Expense Section */
+
+.add-expense-section {
+    background: #e9edff;
+    padding: 25px 30px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.add-expense-section h4 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.add-expense-section p {
+    font-size: 13px;
+    color: #737c93;
+    margin: 0;
+}
+
+.add-expense-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #222b55;
+    color: white;
+    padding: 45px 0 20px;
+}
+
+.footer-brand {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-description {
+    color: #c0c7df;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 350px;
+}
+
+.footer h6 {
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.footer a {
+    display: block;
+    color: #c0c7df;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+.footer hr {
+    border-color: #566087;
+    margin: 30px 0 20px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-bottom p {
+    color: #c0c7df;
+    font-size: 12px;
+    margin: 0;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .dashboard-container {
+        padding-top: 25px;
+    }
+
+    .welcome-section h2 {
+        font-size: 23px;
+    }
+
+    .summary-card h3 {
+        font-size: 23px;
+    }
+
+    .content-card {
+        padding: 18px;
+    }
+
+    .chart-container {
+        height: 250px;
+    }
+
+    .add-expense-section {
+        padding: 22px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .date-display {
+        width: 100%;
+    }
+
+    .welcome-section h2 {
+        font-size: 21px;
+    }
+
+    .table thead th,
+    .table tbody td {
+        white-space: nowrap;
+    }
+
+}
