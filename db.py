@@ -7,10 +7,10 @@ load_dotenv()
 
 def get_connection():
     connection = mysql.connector.connect(
-        host="localhost",
-        port=3308,
-        user="root",
+        host=os.getenv("DB_HOST", "localhost"),
+        port=int(os.getenv("DB_PORT", "3308")),
+        user=os.getenv("DB_USER", "root"),
         password=os.getenv("DB_PASSWORD"),
-        database="spendsmart_db"
+        database=os.getenv("DB_NAME", "spendsmart_db")
     )
     return connection
